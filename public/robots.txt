@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://golamiaboalfzl896-collab.github.io/khoban-restaurant/sitemap.xml
