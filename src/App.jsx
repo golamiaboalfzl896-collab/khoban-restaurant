@@ -121,9 +121,9 @@ export default function App() {
   }
 
   return <div className="site" dir="rtl">
-    <div className="topline">✦ تجربه طعم واقعی و اصیل ایرانی در رستوران خوبان ✦</div>
+    <div className="topline">✦ تجربه طعم واقعی و اصیل ایرانی در کبابخانه خوبان ✦</div>
     <header className="header">
-      <a className="brand" href="#home" onClick={()=>go('home')}><span className="brand-mark">خ</span><span><b>رستوران خوبان</b><small>طعم ماندگار، خاطره همیشگی</small></span></a>
+      <a className="brand" href="#home" onClick={()=>go('home')}><span className="brand-mark">خ</span><span><b>کبابخانه خوبان</b><small>طعم ماندگار، خاطره همیشگی</small></span></a>
       <nav className={mobile?'nav show':'nav'}>
         <a href="#home" onClick={()=>go('home')}>صفحه اصلی</a>
         <a href="#menu" onClick={()=>go('menu')}>منوی غذا</a>
@@ -171,12 +171,12 @@ export default function App() {
         {!filtered.length&&<p className="empty-cart">غذایی با این مشخصات پیدا نشد.</p>}
       </section>
       {page==='home'&&<>
-        <section className="special" id="about"><div className="special-image"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=85" alt="غذای مخصوص رستوران"/></div><div className="special-content"><span className="eyebrow">پیشنهاد ویژه خوبان</span><h2>کیفیت را در هر<br/><em>لقمه احساس کنید</em></h2><p>در رستوران خوبان، هر غذا با دقت انتخاب مواد اولیه، هنر آشپزی و عشق به میزبانی آماده می‌شود.</p><button className="gold-btn" onClick={()=>go('menu')}>دیدن غذاهای ما <ChevronLeft size={18}/></button></div></section>
+        <section className="special" id="about"><div className="special-image"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=85" alt="غذای مخصوص رستوران"/></div><div className="special-content"><span className="eyebrow">پیشنهاد ویژه خوبان</span><h2>کیفیت را در هر<br/><em>لقمه احساس کنید</em></h2><p>در کبابخانه خوبان، هر غذا با دقت انتخاب مواد اولیه، هنر آشپزی و عشق به میزبانی آماده می‌شود.</p><button className="gold-btn" onClick={()=>go('menu')}>دیدن غذاهای ما <ChevronLeft size={18}/></button></div></section>
         <section className="contact" id="contact"><div><span>مشتاق دیدار شما هستیم</span><h2>خوبان، میزبان لحظه‌های خوش شما</h2><p>تهران، میدان انقلاب، خیابان کارگر شمالی، نرسیده به بلوار کشاورز، نبش کوچه احمدی</p></div><div className="contact-links"><a href="tel:"><Phone size={18}/> تماس با رستوران</a><a href="https://www.google.com/maps/search/?api=1&query=تهران+میدان+انقلاب+خیابان+کارگر+شمالی+کوچه+احمدی" target="_blank" rel="noreferrer"><MapPin size={18}/> مشاهده موقعیت رستوران</a></div></section>
       </>}
     </main> : page==='orders' ? <section className="menu-section page-panel"><div className="section-heading"><span>پیگیری خرید</span><h2>سفارش‌های <em>من</em></h2><p>سفارش‌های ثبت‌شده روی همین دستگاه</p></div>{orders.length===0?<p className="empty-cart">هنوز سفارشی ثبت نشده است.</p>:orders.map(o=><article className="order-card" key={o.id}><b>سفارش شماره {String(o.id).slice(-6)}</b><span>{o.date}</span>{o.items.map(i=><p key={i.id}>{i.name} × {i.qty}</p>)}<strong>{money(o.total)}</strong><small>وضعیت: {o.status}</small></article>)}</section> : page==='profile' ? <section className="menu-section page-panel"><div className="section-heading"><span>خوش آمدید</span><h2>حساب <em>کاربری</em></h2><p>برای مدیریت رستوران وارد پنل مدیریت شو.</p></div><button className="gold-btn" onClick={()=>setAdminOpen(true)}><Settings size={17}/> ورود مدیریت</button></section> : page==='admin' ? <section className="menu-section page-panel"><div className="section-heading"><span>مدیریت رستوران</span><h2>پنل <em>مدیریت خوبان</em></h2><p>تعداد غذاها: {foods.length} | سفارش‌های این دستگاه: {orders.length}</p></div><div className="admin-dashboard"><button className="gold-btn" onClick={startNew}><Plus/> افزودن غذای جدید</button><button className="outline-btn" onClick={()=>{setAdmin(false);setPage('home');notify('از پنل مدیریت خارج شدی')}}>خروج از مدیریت</button></div>{orders.map(o=><article className="order-card" key={o.id}><b>سفارش {String(o.id).slice(-6)}</b><p>{o.items.map(i=>i.name+' × '+i.qty).join('، ')}</p><strong>{money(o.total)}</strong></article>)}</section>:null}
 
-    <footer><div className="brand"><span className="brand-mark">خ</span><span><b>رستوران خوبان</b><small>طعم ماندگار، خاطره همیشگی</small></span></div><p>تمامی حقوق برای رستوران خوبان محفوظ است.</p><a href="#home" onClick={()=>go('home')}>بازگشت به بالا ↑</a></footer>
+    <footer><div className="brand"><span className="brand-mark">خ</span><span><b>کبابخانه خوبان</b><small>طعم ماندگار، خاطره همیشگی</small></span></div><p>تمامی حقوق برای کبابخانه خوبان محفوظ است.</p><a href="#home" onClick={()=>go('home')}>بازگشت به بالا ↑</a></footer>
 
     <nav className="bottom-nav">
       <button className={page==='home'?'selected':''} onClick={()=>go('home')}><Home/><small>خانه</small></button>

@@ -37,9 +37,9 @@ export default function App() {
   }
 
   return <div className="site" dir="rtl">
-    <div className="topline">✦ تجربه طعم واقعی و اصیل ایرانی در رستوران خوبان ✦</div>
+    <div className="topline">✦ تجربه طعم واقعی و اصیل ایرانی در کبابخانه خوبان ✦</div>
     <header className="header">
-      <a className="brand" href="#"><span className="brand-mark">خ</span><span><b>رستوران خوبان</b><small>طعم ماندگار، خاطره همیشگی</small></span></a>
+      <a className="brand" href="#"><span className="brand-mark">خ</span><span><b>کبابخانه خوبان</b><small>طعم ماندگار، خاطره همیشگی</small></span></a>
       <nav className={mobile?'nav show':'nav'}>
         <a href="#home" onClick={()=>setMobile(false)}>صفحه اصلی</a>
         <a href="#menu" onClick={()=>setMobile(false)}>منوی غذا</a>
@@ -83,13 +83,13 @@ export default function App() {
 
       <section className="special" id="about">
         <div className="special-image"><img src={photo('photo-1555939594-58d7cb561ad1')} alt="غذای مخصوص رستوران"/></div>
-        <div className="special-content"><span className="eyebrow">پیشنهاد ویژه خوبان</span><h2>کیفیت را در هر<br/><em>لقمه احساس کنید</em></h2><p>در رستوران خوبان، هر غذا با دقت انتخاب مواد اولیه، هنر آشپزی و عشق به میزبانی آماده می‌شود تا تجربه‌ای متفاوت داشته باشید.</p><a className="gold-btn" href="#menu">دیدن غذاهای ما <ChevronLeft size={18}/></a></div>
+        <div className="special-content"><span className="eyebrow">پیشنهاد ویژه خوبان</span><h2>کیفیت را در هر<br/><em>لقمه احساس کنید</em></h2><p>در کبابخانه خوبان، هر غذا با دقت انتخاب مواد اولیه، هنر آشپزی و عشق به میزبانی آماده می‌شود تا تجربه‌ای متفاوت داشته باشید.</p><a className="gold-btn" href="#menu">دیدن غذاهای ما <ChevronLeft size={18}/></a></div>
       </section>
 
       <section className="contact" id="contact"><div><span>مشتاق دیدار شما هستیم</span><h2>خوبان، میزبان لحظه‌های خوش شما</h2><p>برای سفارش یا دریافت اطلاعات با ما در ارتباط باشید.</p></div><div className="contact-links"><a href="tel:"><Phone size={18}/> تماس با رستوران</a><a href="#"><MapPin size={18}/> مشاهده موقعیت رستوران</a></div></section>
     </main>
 
-    <footer><div className="brand"><span className="brand-mark">خ</span><span><b>رستوران خوبان</b><small>طعم ماندگار، خاطره همیشگی</small></span></div><p>تمامی حقوق برای رستوران خوبان محفوظ است.</p><a href="#home">بازگشت به بالا ↑</a></footer>
+    <footer><div className="brand"><span className="brand-mark">خ</span><span><b>کبابخانه خوبان</b><small>طعم ماندگار، خاطره همیشگی</small></span></div><p>تمامی حقوق برای کبابخانه خوبان محفوظ است.</p><a href="#home">بازگشت به بالا ↑</a></footer>
 
     {toast&&<div className="toast">✓ {toast}</div>}
     {open&&<div className="modal-back" onClick={()=>setOpen(false)}><div className="cart-panel" onClick={e=>e.stopPropagation()}>
